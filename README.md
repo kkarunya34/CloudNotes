@@ -57,7 +57,7 @@ CloudNote/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kkarunya34/CloudNotes.git
 ```
 
 ### 2. Install Backend Dependencies
@@ -73,7 +73,7 @@ Create a `.env` file inside the backend folder.
 
 ```env
 PORT=5000
-MONGO_URI=YOUR_MONGODB_ATLAS_CONNECTION_STRING
+MONGO_URI=mongodb+srv://kkarunya34_db_user:<db_password>@cloudnotesdb.dgpcqcf.mongodb.net/
 ```
 
 ### 4. Start the Backend
